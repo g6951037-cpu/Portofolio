@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio | Beranda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+           header {
+    background: url("beach.jpg") no-repeat center;
+    background-size: cover;
+    height: 300px; /* bisa kamu ubah */
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* tengah vertikal */
+    align-items: center;     /* tengah horizontal */
+    
+    text-align: center;
+    color: white;
+    position: relative;
+}
+        }
+
+       header {
+    background: url("beach.jpg") no-repeat center;
+    background-size: cover;
+    height: 300px;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+  nav {
+    background-color: #3498db;
+    padding: 10px;
+
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* INI YANG BIKIN JARAK */
+}
+        }
+
+      nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* GRID UTAMA */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        /* TEKS KIRI */
+        .content-text h2 {
+            color: #16a085;
+        }
+
+        .content-text p {
+            text-align: justify;
+        }
+
+        /* GRID GAMBAR KANAN */
+    .content-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 300px 300px;
+        gap: 0;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .content-gallery img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+        footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+        /* RESPONSIVE (HP) */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>PORTOFOLIO Muhammad Gabellino Rachma </h1>
+    <p>Karya Nyata dari Proses Belajar</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">My Project</a>
+</nav>
+
+<div class="container">
+
+    <div class="content-grid">
+
+        <!-- BAGIAN KIRI: TEKS (WAJIB DIISI SENDIRI) -->
+        <div class="content-text">
+
+            <h2>Selamat Datang di Website Portofolio</h2>
+            <p>
+                Website ini merupakan media pendukung untuk menampilkan hasil
+                Ujian Praktik Terintegrasi. Konten utama pada website ini adalah
+                video broadcasting pembelajaran yang berisi penyampaian teks
+                argumentasi secara lisan.
+            </p>
+
+            <h2>Tentang Website Ini</h2>
+            <p>
+                Website ini merupakan website portofolio digital yang berisi
+                hasil karya dan pembelajaran saya selama mengikuti Ujian Praktik
+                Terintegrasi.
+            </p>
+
+            <h2>Tujuan Pembuatan Website</h2>
+            <p>
+                Tujuan pembuatan website ini adalah untuk menampilkan karya
+                yang telah saya buat serta melatih kemampuan saya dalam
+                membuat website sederhana menggunakan HTML.
+            </p>
+
+            <h2>Topik Argumentasi dan Alasan Pemilihan</h2>
+            <p>
+                <i>
+                Saya memilih tema, Pentingnya Internship untuk siswa untuk menyiapkan dan mengembangkan siswa menjadi jauh lebih baik karena sebagai siswa kita harus sudah memiliki ilmu dasar untuk bekerja agar nanti bisa mewujudkan Indonesia Emas 20245.
+                </i>
+            </p>
+
+            <h2>Harapan dari Video</h2>
+            <p>
+                <i>
+                Saya harap video saya bisa menjadi video yang bermanfaat dan meninspirasi.
+                </i>
+            </p>
+
+            <h2>Refleksi, Kesan, dan Pesan</h2>
+            <p>
+                <i>
+                Menuntut ilmu di alki adalah salah satu hal yang menabjukkan bagi saya mendapat ilmu baru walaupun di kelas 9 ini sangat sibuk tapi semoga saya bisa mendapat nilai yang bagus. Semoga alki selalu berkembang dan jaya.
+                </i>
+            </p>
+
+        </div>
+
+        <!-- BAGIAN KANAN: GRID GAMBAR (BEBAS KREATIF) -->
+        <div class="content-gallery">
+            <img src="image beach.jpg" alt="Gambar Bebas 1">
+            <img src="165 - 5-wisata-laut-terindah-di-indonesia-min.jpg" alt="Gambar Bebas 2">
+            <img src="KK_PROJECT21-9642.JPG" alt="Gambar Bebas 3">
+            <img src="KK_PROJECT21-9546.JPG" alt="Gambar Bebas 4">
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Ujian Praktik Terintegrasi | SMPIT Al Haraki | Muhammad Gabellino Rachmat@2026 </p>
+</footer>
+
+</body>
+</html>
